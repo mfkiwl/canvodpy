@@ -57,7 +57,7 @@
 | canvodpy/src/canvodpy/orchestrator/store\_retry.py                              |       51 |        8 |     84% |68, 91-102, 175 |
 | canvodpy/src/canvodpy/orchestrator/vod\_phase.py                                |      231 |       45 |     81% |161-167, 185-243, 263-264, 266-271, 477-486 |
 | canvodpy/src/canvodpy/orchestrator/vod\_reconcile.py                            |       54 |        0 |    100% |           |
-| canvodpy/src/canvodpy/run\_history.py                                           |      434 |       26 |     94% |342, 369, 378, 380, 812-813, 859, 1061, 1068-1070, 1151-1154, 1286-1287, 1291, 1303-1304, 1330, 1346-1355, 1361-1363 |
+| canvodpy/src/canvodpy/run\_history.py                                           |      434 |       25 |     94% |369, 378, 380, 812-813, 859, 1061, 1068-1070, 1151-1154, 1286-1287, 1291, 1303-1304, 1330, 1346-1355, 1361-1363 |
 | canvodpy/src/canvodpy/utils/\_\_init\_\_.py                                     |        0 |        0 |    100% |           |
 | canvodpy/src/canvodpy/utils/history.py                                          |        7 |        0 |    100% |           |
 | canvodpy/src/canvodpy/vod\_calculation.py                                       |       23 |        1 |     96% |        58 |
@@ -181,7 +181,7 @@
 | packages/canvod-readers/src/canvod/readers/nmea/\_\_init\_\_.py                 |        2 |        0 |    100% |           |
 | packages/canvod-readers/src/canvod/readers/nmea/exceptions.py                   |       10 |        0 |    100% |           |
 | packages/canvod-readers/src/canvod/readers/nmea/v4\_00.py                       |      389 |       48 |     88% |74-75, 186, 194, 199, 206, 260-261, 271, 319, 327-328, 417-418, 422-424, 428-429, 499-500, 527, 531, 535, 539-543, 547, 551-555, 561, 595-596, 649-651, 745, 750-751, 806-807, 832-833 |
-| packages/canvod-readers/src/canvod/readers/preprocessing.py                     |      199 |       13 |     93% |165, 169-177, 183, 295, 300-303, 307, 319, 378, 390 |
+| packages/canvod-readers/src/canvod/readers/preprocessing.py                     |      199 |       12 |     94% |165, 169-177, 183, 295, 300-303, 307, 319, 390 |
 | packages/canvod-readers/src/canvod/readers/rinex/\_\_init\_\_.py                |        4 |        0 |    100% |           |
 | packages/canvod-readers/src/canvod/readers/rinex/nav.py                         |      105 |        3 |     97% |234, 241, 253 |
 | packages/canvod-readers/src/canvod/readers/rinex/v2\_11.py                      |      749 |      152 |     80% |188-191, 207, 221, 283-285, 343, 374-375, 392-396, 399, 422, 424-428, 434, 437-438, 446-448, 451, 467-468, 470-471, 487-490, 518, 521, 527-528, 590-591, 741, 744, 752, 780, 784-798, 802-804, 808, 812-816, 875-880, 951-952, 956, 993-994, 997-998, 1086-1091, 1096-1101, 1123-1137, 1140-1142, 1191, 1195-1213, 1291, 1298, 1300, 1308, 1373, 1375, 1384, 1394-1395, 1422, 1517, 1566, 1586, 1592, 1595-1602, 1614-1630, 1649-1692, 1724, 1728, 1736-1738, 1744, 1769-1774 |
@@ -255,7 +255,7 @@
 | packages/canvod-viz/src/canvod/viz/widgets/hemisphere\_widgets.py               |       27 |        0 |    100% |           |
 | packages/canvod-vod/src/canvod/vod/\_\_init\_\_.py                              |        4 |        0 |    100% |           |
 | packages/canvod-vod/src/canvod/vod/calculator.py                                |       76 |        8 |     89% |56, 78, 122, 129-136 |
-| **TOTAL**                                                                       | **30898** | **7222** | **77%** |           |
+| **TOTAL**                                                                       | **30898** | **7220** | **77%** |           |
 
 
 ## Setup coverage badge
